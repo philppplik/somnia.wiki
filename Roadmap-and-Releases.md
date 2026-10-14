@@ -11,9 +11,10 @@
 | [v12.2.0-alpha.7](https://github.com/philppplik/somnia/releases/tag/v12.2.0-alpha.7) | Studio shell, command/Agent parameter forms; Windows/Linux only |
 | [v12.2.0-beta.1](https://github.com/philppplik/somnia/releases/tag/v12.2.0-beta.1) | First public beta and first macOS build (Apple Silicon DMG, ad-hoc signed, not notarized); same code as alpha.7 |
 | [v12.2.0-beta.2](https://github.com/philppplik/somnia/releases/tag/v12.2.0-beta.2) | Experimental deploy, frameworks and Somnia CLI; page scripts run in live preview by default; `somnia attach` fix |
-| [v12.2.0-beta.3](https://github.com/philppplik/somnia/releases/tag/v12.2.0-beta.3) | Latest pre-release checked; Vibe Space stale-owner fix, context chip and its Settings toggle removed, `somnia attach` race fix |
+| [v12.2.0-beta.3](https://github.com/philppplik/somnia/releases/tag/v12.2.0-beta.3) | Vibe Space stale-owner fix, context chip and its Settings toggle removed, `somnia attach` race fix |
+| [v12.2.0-beta.4](https://github.com/philppplik/somnia/releases/tag/v12.2.0-beta.4) | Latest pre-release checked; signed auto-update, Windows + Linux ARM64 builds, settings transfer, provider reasoning replay, studio lifecycle, per-studio layout restore |
 
-Checked **13 October 2026**. This is a snapshot, not an automatic latest-version feed. Use [all releases](https://github.com/philppplik/somnia/releases) for later publications and their known issues.
+Checked **14 October 2026**. This is a snapshot, not an automatic latest-version feed. Use [all releases](https://github.com/philppplik/somnia/releases) for later publications and their known issues.
 
 v12.0.0 is superseded by the hotfix. Stable 12.0.1 still lists a limitation for extension commands with custom argument schemas. Later alpha behavior must not be attributed to that stable installer.
 
@@ -25,7 +26,7 @@ Current-release behavior is established by release notes, actual assets and the 
 
 ## Development boundaries
 
-Deploy, frameworks and the Somnia CLI are labelled **experimental** in the beta.2 and beta.3 release notes and may change. No stable date is promised. Computer use is not available in the checked alpha. Desktop acceptance, codecs, generated engine assets and real provider/server behavior can impose separate gates.
+Deploy, frameworks and the Somnia CLI are labelled **experimental** in the beta.2, beta.3 and beta.4 release notes and may change. No stable date is promised. Computer use is not available in the checked alpha. Desktop acceptance, codecs, generated engine assets and real provider/server behavior can impose separate gates.
 
 See [[Deploy]], [[Frameworks]], [[Studios]] and [[AI and Collaboration]] for specific limits.
 
