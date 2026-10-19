@@ -1,16 +1,33 @@
 **Somnia**
 
-- [[Home]]
-- [[Getting Started]]
-- [[Features]]
-- [[Studios]]
-- [[Code Studio]]
-- [[Extensions and SDK]]
-- [[AI and Collaboration]]
-- [[Deploy]]
-- [[Frameworks]]
-- [[Roadmap and Releases]]
-- [[Contributing]]
-- [[FAQ]]
+- [Home](Home)
+- [Ai And Collaboration](Ai-And-Collaboration)
+- [Cli](Cli)
+- [Deploy](Deploy)
+- [Extensions](Extensions)
+- [Faq](Faq)
+- [Features](Features)
+- [Frameworks](Frameworks)
+- [Hero Actions](Hero-Actions)
+- [Local Ai](Local-Ai)
+- [Local Source Search](Local-Source-Search)
+- [Quickstart](Quickstart)
+- [Releases](Releases)
+- [Settings](Settings)
+- [Studios](Studios)
+- [Studio 3d](Studio-3d)
+- [Studio Animation](Studio-Animation)
+- [Studio Code](Studio-Code)
+- [Studio Design](Studio-Design)
+- [Studio Documents](Studio-Documents)
+- [Studio Interface](Studio-Interface)
+- [Studio Photos](Studio-Photos)
+- [Studio Sheets](Studio-Sheets)
+- [Studio Slides](Studio-Slides)
+- [Studio Sound](Studio-Sound)
+- [Studio Vector](Studio-Vector)
+- [Studio Vibe Space](Studio-Vibe-Space)
+- [Studio Video](Studio-Video)
+- [Troubleshooting](Troubleshooting)
 
 [Repository](https://github.com/philppplik/somnia) · [Releases](https://github.com/philppplik/somnia/releases)

@@ -1,39 +1,45 @@
-# Somnia documentation
+<!-- Generated from docs/guide by scripts/wiki-sync.mjs. Edit the guide, not this page. -->
 
-Somnia is a local-first creative editor with a visual HTML/CSS workspace, code editing, and dedicated studios for documents and media. The project is MIT licensed. Local editing does not require a cloud account; optional AI and collaboration have their own setup and privacy boundaries.
+# Somnia user guide
 
-## Start here
+The user guide explains how to use Somnia. It is the front door for people who use the app. Technical design, architecture and decision records stay in the rest of [`docs/`](https://github.com/philppplik/somnia/blob/main/docs/README.md) and are linked from here.
 
-| Goal | Guide |
+## Status labels
+
+Every page states what is shipped and what is not. We use three labels and nothing else.
+
+| Label | Meaning |
 | --- | --- |
-| Download and open your first project | [[Getting Started]] |
-| Understand the editing tools | [[Features]] |
-| Choose a workspace for your file | [[Studios]] |
-| Edit a website and use the live view | [[Code Studio]] |
-| Install or build an extension | [[Extensions and SDK]] |
-| Understand publishing status | [[Deploy]] |
-| Work with framework projects | [[Frameworks]] |
-| Use optional AI or collaboration | [[AI and Collaboration]] |
-| Build the app or contribute | [[Contributing]] |
-| Find plans and release evidence | [[Roadmap and Releases]] |
-| Fix common problems | [[FAQ]] |
+| **Stable** | In the latest stable release on [GitHub Releases](https://github.com/philppplik/somnia/releases). |
+| **Pre-release** | In an alpha or beta of the current line. Can change or break. Not in the latest stable. |
+| **In development** | Concept or branch only. Do not rely on it. |
 
-## Release scope
+A passing test, a merged branch or a mock-server run does not move a feature to Stable. Only a published release does.
 
-Documentation baseline: **13 October 2026**. Latest stable checked: **v12.0.1**. Latest alpha checked: **v12.2.0-alpha.7**. Features added in the alpha line are labelled separately; they are not claims about the stable installer.
+## Pages
 
-- [Stable release and installers](https://github.com/philppplik/somnia/releases/tag/v12.0.1)
-- [Alpha release and known limits](https://github.com/philppplik/somnia/releases/tag/v12.2.0-alpha.7)
-- [All releases](https://github.com/philppplik/somnia/releases)
+| Start here | Page |
+| --- | --- |
+| Install, open a project, first save | [Quickstart](Quickstart) |
+| What each studio does and where its docs are | [Studios](Studios) |
+| The primary button next to Account | [Header hero actions](Hero-Actions) |
+| Publish a site over SSH or FTP | [Deploy](Deploy) |
+| React, Vue, Svelte, Next, Astro and more | [Frameworks](Frameworks) |
+| `somnia run`, background runs, exit codes | [Command line](Cli) |
+| Add commands, panels and themes | [Extensions](Extensions) |
+| Where options live | [Settings](Settings) |
+| Run AI on your own machine | [Local AI](Local-Ai) |
+| Something broke | [Troubleshooting](Troubleshooting) |
+| Quick answers | [FAQ](Faq) |
+| What exists in the editor | [Features](Features) |
+| Search selected open text locally | [Local source search](Local-Source-Search) |
+| AI and collaboration | [AI and collaboration](Ai-And-Collaboration) |
+| Versions and roadmap | [Releases](Releases) |
 
-Alpha builds are for testing, not production use. The alpha.7 assets cover Windows and Linux; there is no macOS installer in that release. CI and browser tests do not establish that every feature has been tested on every desktop platform.
+## Rules for writing docs
 
-## Screenshots
+See [DOCS-STYLE.md](https://github.com/philppplik/somnia/blob/main/docs/DOCS-STYLE.md). The short version: English, one home per topic, link instead of copy, state the status, no real keys, hosts or personal data in examples.
 
-![Somnia split view](https://raw.githubusercontent.com/philppplik/somnia/main/docs/assets/readme/02-split.png)
+## Latest prerelease
 
-Repository screenshot: web build with mocked desktop commands. It illustrates the editor layout, not current native-platform acceptance or the latest alpha shell.
-
-## Documentation policy
-
-This wiki is a reader's guide. Detailed implementation notes stay in the [repository documentation](https://github.com/philppplik/somnia/tree/main/docs). Some notes describe an older branch or a design proposal. Check their status and compare them with the release you installed. Release notes and actual assets take priority for download and release claims; roadmap estimates are not shipping promises.
+[Somnia 12.2.0-beta.9](https://github.com/philppplik/somnia/releases/tag/v12.2.0-beta.9) adds advanced export dialogs, timeline markers, automation curves, code line operations and office import/export improvements. Built from the green full-matrix run on ac4717b4.

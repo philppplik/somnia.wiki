@@ -1,23 +1,42 @@
-# Deploy
+<!-- Generated from docs/guide by scripts/wiki-sync.mjs. Edit the guide, not this page. -->
 
-**Status: in development.** Integrated SSH/SFTP publishing, Node application deployment and FTP/FTPS targets are not documented as shipped in the checked stable v12.0.1 or alpha v12.2.0-alpha.7 release notes. This page is a status boundary, not a setup guide for a released feature.
+# Deploy (Publish)
 
-| Workstream | Wiki status |
-| --- | --- |
-| SSH/SFTP publishing | In development; no released-use claim |
-| Node application deployment | In development; no released-use claim |
-| FTP/FTPS shared-hosting target | In development; no released-use claim |
+Status: **In development.** Publishing is not part of the latest stable release. Check the release notes of the pre-release you run before you rely on it. A mock-server test or a passing build is not proof that a real server works.
 
-A source branch, mock-server test, successful compile or passing CI job is not proof that a real server has been configured, that a deployment is live, or that rollback works on every provider. No real-server acceptance is claimed here.
+Publish uploads the built files of a web project to a server you own and lets you roll back. It is desktop only. The web build does not offer it.
 
-## What you can do without integrated deployment
+## Targets
 
-Use the existing project export workflow and deploy the resulting files through your own hosting tools. Exporting a ZIP, folder or HTML file does not upload it or create hosting. Inspect the export, especially local links and asset paths.
+| Target | What it does | Technical doc |
+| --- | --- | --- |
+| SSH / SFTP, static site | Uploads a release, switches to it, health-checks it | [Deploy core](https://github.com/philppplik/somnia/blob/main/docs/deploy/core.md), [Publish panel](https://github.com/philppplik/somnia/blob/main/docs/publish-panel.md) |
+| SSH, Node app | Deploys a prebuilt Node bundle and its runtime | [Node runtime](https://github.com/philppplik/somnia/blob/main/docs/deploy/runtime.md) |
+| FTP / FTPS shared hosting | Uploads files to a plain hosting plan | [FTP](https://github.com/philppplik/somnia/blob/main/docs/deploy/ftp.md) |
 
-## Before any future server publish
+## How a publish works
 
-Check the release-specific target support and setup guide. Review the destination, changed files, credentials boundary, transport security, remote changes and rollback conditions. Creating a server or using a hosting plan can cost money; Somnia's MIT license does not make hosting free.
+1. Open **Publish** (header button, **Project > Publish...**, command `deploy.open`, or **Ctrl+Shift+U**).
+2. Add a server. The form saves only metadata. No password is stored.
+3. First time only: the setup wizard creates an ed25519 key in the OS credential store, shows the host key for you to trust, and shows a bootstrap script. You can run the script yourself in your provider console, or let Somnia run it once with a temporary admin login. Details: [First-time setup](https://github.com/philppplik/somnia/blob/main/docs/deploy-setup.md).
+4. Check DNS. A mismatch stays visibly unverified. You can still publish.
+5. Somnia shows the list of files to be uploaded. You confirm every publish and every rollback.
+6. Progress shows connect, check, upload, switch, health.
+7. **Rollback** lists earlier releases.
 
-This wiki does not publish speculative command names, server bootstrap scripts or promises about availability. A user-facing tutorial should be added only when the release, installer support and acceptance limits can be cited.
+Commands and their rules: [Deploy commands](https://github.com/philppplik/somnia/blob/main/docs/deploy-commands.md).
 
-[Releases](https://github.com/philppplik/somnia/releases) · [[Roadmap and Releases]] · [[Frameworks]]
+## Safety rules
+
+- A changed host key is never trusted automatically.
+- Passwords are used once and not saved, logged or sent anywhere but the server.
+- Files such as `.git`, `.ssh`, `.env*` and private keys are rejected from uploads.
+- The server user is an unprivileged `somnia` user after setup.
+
+## Cost
+
+A server or hosting plan can cost money. Somnia's MIT license does not make hosting free.
+
+## Without Publish
+
+Export the project (ZIP, folder or single HTML) and upload it with your own tools. Check local links and asset paths in the export first.

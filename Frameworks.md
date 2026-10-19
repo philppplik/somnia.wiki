@@ -1,21 +1,31 @@
+<!-- Generated from docs/guide by scripts/wiki-sync.mjs. Edit the guide, not this page. -->
+
 # Frameworks
 
-## Source editing versus framework integration
+Status depends on the framework. Check the release notes of your version.
 
-The Code Studio accepts text/code files, including HTML, CSS, JS, JSX, TS and TSX in its source registry. Opening one of these files is not proof that Somnia compiles it, runs a dev server, renders its framework components or supports server-side rendering.
+| Item | Status |
+| --- | --- |
+| Editing HTML, CSS, JS, JSX, TS and TSX as source in Code Studio | **Stable** |
+| Live view of project-relative files and relative ES modules in a web page | **Pre-release** (12.2 line). ES module cycles are not supported. |
+| New project templates: React, Vue, Svelte, Solid (TypeScript or JavaScript) with managed install and preview | **Pre-release** |
+| Next.js, Astro, Nuxt, SvelteKit | **In development** |
+| Tailwind and Bootstrap | Editable as source. No dedicated compiler or visual support is claimed. |
 
-The released 12.2 alpha live view supports project-relative resources and relative ES module chains for web pages. It does not establish an integrated package-manager/dev-server workflow. ES module cycles remain unsupported in the checked alpha.
+## Framework projects
 
-## New integrations
+**Project > New project** creates a project from an offline template with pinned dependency versions. Framework projects open in Code Studio with preview controls, not in the HTML visual editor.
 
-**In development, not a released-use claim:** integrated Next.js, Astro, Nuxt and SvelteKit workflows. No compatibility matrix or automatic package installation is promised here. Use your project's own supported CLI/toolchain until a Somnia release documents the integration and limits.
+- **Run preview** starts a development server managed by Somnia.
+- **Open preview** shows it in a separate window with no editor access. Closing that window stops the server.
+- Alt-click an element in the preview to jump to its source.
 
-Tailwind and Bootstrap files can be edited as project source, but this wiki does not claim a dedicated framework compiler or full visual component support. Somnia's own use of React, Tailwind and UI primitives to build its interface is unrelated to support for a user's framework project.
+The first run asks to download a Node runtime into Somnia's private app data. It is pinned and checked by SHA-256. You can remove it later. Code editing works without it. Install runs with scripts disabled. Project `package.json` scripts do not choose what runs.
+
+Limits: two project processes in total, one per project. Install times out after 10 minutes, build after 5.
+
+More: [React projects](https://github.com/philppplik/somnia/blob/main/docs/frameworks/react-projects.md), [Vue, Svelte and Solid](https://github.com/philppplik/somnia/blob/main/docs/frameworks/vue-svelte-solid-projects.md), [Framework runner](https://github.com/philppplik/somnia/blob/main/docs/framework-runner.md), [Live preview](https://github.com/philppplik/somnia/blob/main/docs/live-preview-architecture.md), [Live view navigation](https://github.com/philppplik/somnia/blob/main/docs/live-preview-navigation.md).
 
 ## Components
 
-Somnia's Components panel stores reusable HTML blocks and variants. The documented library is per app profile, not automatically a framework package or a project-synced dependency. Replacing a component variant can replace structure; inspect the result and use Undo if needed.
-
-Component thumbnails run in a restricted preview. The older component-browser guide notes that external/linked styles can be absent, so an unstyled thumbnail is not proof that the project's live page is broken.
-
-Sources: [Code studio registry](https://github.com/philppplik/somnia/blob/main/phase1/src/lib/studios/code.ts), [component system](https://github.com/philppplik/somnia/blob/main/docs/features/component-system.md), [component browser](https://github.com/philppplik/somnia/blob/main/docs/features/component-browser.md), [alpha.5 release](https://github.com/philppplik/somnia/releases/tag/v12.2.0-alpha.5).
+The Components panel stores reusable HTML blocks and variants per app profile. They are not framework packages. Thumbnails render in a restricted preview, so an unstyled thumbnail does not mean your page is broken. See [Component system](https://github.com/philppplik/somnia/blob/main/docs/features/component-system.md).

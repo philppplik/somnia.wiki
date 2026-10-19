@@ -1,3 +1,5 @@
+<!-- Generated from docs/guide by scripts/wiki-sync.mjs. Edit the guide, not this page. -->
+
 # Features
 
 Capabilities vary by release, studio and platform. This page describes the documented editor baseline; the alpha-only additions below are separate from stable 12.0.1.
@@ -10,19 +12,19 @@ Capabilities vary by release, studio and platform. This page describes the docum
 - Reusable components and variants, component browsing, and responsive viewport controls.
 - ZIP, folder, single HTML and Markdown export.
 
-See [[Code Studio]] for the live-preview scope.
+See [Code Studio](Studio-Code) for the live-preview scope.
 
 ## Documents and media
 
-Dedicated studios provide bounded document and media workflows, rather than full compatibility with every feature of the original authoring application. Some imports remain preview-only. Save a copy and inspect the exported file. See [[Studios]].
+Dedicated studios provide bounded document and media workflows, rather than full compatibility with every feature of the original authoring application. Some imports remain preview-only. Save a copy and inspect the exported file. See [Studios](Studios).
 
 PDF tools include annotations and AcroForm field design; XFA is view-only. Raster and vector editing have separate tools and history. Video export depends on the platform's codec support. Sound's documented export format is WAV.
 
 ## Optional workflows
 
-- [[Extensions and SDK]]: commands, snippets, themes and panels, with version-specific runtime and permission limits.
-- [[AI and Collaboration]]: reviewed AI changes and self-hosted/LAN collaboration. Cloud AI is optional and needs approved context.
-- [[Deploy]] and [[Frameworks]]: new integrated publishing/framework workflows are **in development**, not verified features of the checked releases.
+- [Extensions and SDK](Extensions): commands, snippets, themes and panels, with version-specific runtime and permission limits.
+- [AI and Collaboration](Ai-And-Collaboration): reviewed AI changes and self-hosted/LAN collaboration. Cloud AI is optional and needs approved context.
+- [Deploy](Deploy) and [Frameworks](Frameworks): new integrated publishing/framework workflows are **in development**, not verified features of the checked releases.
 
 ## Alpha additions
 
