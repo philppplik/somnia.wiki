@@ -42,4 +42,4 @@ See [DOCS-STYLE.md](https://github.com/philppplik/somnia/blob/main/docs/DOCS-STY
 
 ## Latest prerelease
 
-[Somnia 12.2.0-beta.9](https://github.com/philppplik/somnia/releases/tag/v12.2.0-beta.9) adds advanced export dialogs, timeline markers, automation curves, code line operations and office import/export improvements. Built from the green full-matrix run on ac4717b4.
+[Somnia 12.2.0-beta.10](https://github.com/philppplik/somnia/releases/tag/v12.2.0-beta.10) adds an unsigned Preview of the custom Windows setup (Somnia-Setup-preview-unsigned.exe) next to the regular installers. Built from the green full-matrix run on 0c17a188.
