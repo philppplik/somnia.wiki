@@ -40,6 +40,6 @@ A passing test, a merged branch or a mock-server run does not move a feature to 
 
 See [DOCS-STYLE.md](https://github.com/philppplik/somnia/blob/main/docs/DOCS-STYLE.md). The short version: English, one home per topic, link instead of copy, state the status, no real keys, hosts or personal data in examples.
 
-## Latest prerelease
+## Latest stable
 
-[Somnia 12.2.0-beta.10](https://github.com/philppplik/somnia/releases/tag/v12.2.0-beta.10) adds an unsigned Preview of the custom Windows setup (Somnia-Setup-preview-unsigned.exe) next to the regular installers. Built from the green full-matrix run on 0c17a188.
+[Somnia 12.2.0](https://github.com/philppplik/somnia/releases/tag/v12.2.0) is the first stable release of the 12.2 line. Built from the green full-matrix run on 81497996. The custom Windows setup stays an unsigned preview.
